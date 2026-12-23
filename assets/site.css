@@ -424,8 +424,11 @@ footer nav a { display: inline-flex; align-items: center; min-height: 44px; padd
 .doc li { margin: 0.35em 0; }
 .doc strong { color: var(--fg); }
 .doc code { background: var(--container); padding: 0.1em 0.4em; border-radius: 6px; font-size: 0.92em; }
-.doc table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; display: block; overflow-x: auto; }
-.doc th, .doc td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid rgba(201, 170, 255, 0.14); min-width: 8em; }
+/* Tables wrap inside the page instead of scrolling sideways: a region that
+   scrolls cannot be reached by keyboard unless it takes focus. */
+.doc table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; table-layout: fixed; }
+.doc th, .doc td { text-align: left; vertical-align: top; padding: 10px 10px 10px 0; border-bottom: 1px solid rgba(201, 170, 255, 0.14); overflow-wrap: break-word; hyphens: auto; }
+.doc th:last-child, .doc td:last-child { padding-right: 0; }
 .doc th { color: var(--fg); font-weight: 800; }
 .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; color: var(--muted); font-size: 0.875rem; margin-bottom: 10px; }
 .crumbs a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; color: var(--secondary); }
