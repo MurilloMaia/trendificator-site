@@ -425,10 +425,21 @@ footer nav a { display: inline-flex; align-items: center; min-height: 44px; padd
 .doc strong { color: var(--fg); }
 .doc code { background: var(--container); padding: 0.1em 0.4em; border-radius: 6px; font-size: 0.92em; }
 /* Tables wrap inside the page instead of scrolling sideways: a region that
-   scrolls cannot be reached by keyboard unless it takes focus. */
-.doc table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; table-layout: fixed; }
-.doc th, .doc td { text-align: left; vertical-align: top; padding: 10px 10px 10px 0; border-bottom: 1px solid rgba(201, 170, 255, 0.14); overflow-wrap: break-word; hyphens: auto; }
+   scrolls cannot be reached by keyboard unless it takes focus. The layout is
+   automatic, so each column is at least as wide as its longest word and no
+   word is cut or hyphenated at any phone width from 320 px up; the smaller
+   type on phones leaves room for that. */
+.doc table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+.doc th, .doc td { text-align: left; vertical-align: top; padding: 10px 10px 10px 0; border-bottom: 1px solid rgba(201, 170, 255, 0.14); }
 .doc th:last-child, .doc td:last-child { padding-right: 0; }
+@media (max-width: 480px) { .doc table { font-size: 0.875rem; } }
+@media (max-width: 350px) { .doc table { font-size: 0.8125rem; } }
+/* Narrower than any current phone: equal columns that may break a word,
+   so the table still never grows wider than the page. */
+@media (max-width: 319px) {
+  .doc table { table-layout: fixed; }
+  .doc th, .doc td { overflow-wrap: break-word; }
+}
 .doc th { color: var(--fg); font-weight: 800; }
 .crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; color: var(--muted); font-size: 0.875rem; margin-bottom: 10px; }
 .crumbs a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; color: var(--secondary); }
