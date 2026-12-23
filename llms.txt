@@ -1,0 +1,25 @@
+# Trendificator
+
+> Trendificator ("Trendifica aí") is an iPhone app, made in Brazil, that turns the trend of the day into the user's own short vertical video. It gives a ready-made script split into scenes, guides the recording with a teleprompter that sets the pace and a framing guide, then assembles the video with word-by-word captions, camera moves, transitions and sound effects. Everything is processed on the phone.
+
+Status: In closed testing through TestFlight; not on the App Store yet, and there is no public link to join. There is no public price yet. Platform: iPhone, iOS 15 or later. Interface languages: Brazilian Portuguese and English; the ready-made scripts are in Brazilian Portuguese.
+
+## Facts
+
+- Who it is for: small businesses and freelancers who need to post Reels, TikToks or YouTube Shorts but do not know what to say, freeze in front of the camera or cannot edit.
+- Trend of the day: one featured template a day, from a catalog of 14 speaking formats (for example "Uma dica rápida", "3 erros que eu cometi no começo", "Mito ou verdade?"). No dancing and no lip-sync.
+- Guided recording: 3-2-1 countdown; a karaoke-style teleprompter where each word lights up when it should be said, at 110 to 220 words per minute; a dashed framing guide with the safe areas of Instagram, TikTok and YouTube Shorts; practice mode that records nothing; retakes per scene; auto-stop at the last word.
+- Captions without AI: the app sets the pace, so the timings that light each word on the teleprompter are reused for the captions. There is no speech recognition and the video does not leave the phone to be captioned.
+- Automatic assembly: scenes joined into a 1080×1920 video with dynamic captions (blocks of up to 3 words, the active word highlighted), slow zoom, punch-in on a key word, transitions and sound effects. Four optional public-domain (CC0) background tracks, or no music.
+- Several videos from one recording: a template has more than one version of the hook and of the call to action, and the app combines the recorded scenes. Example: "Uma dica rápida" has 3 hooks, 1 body and 3 calls to action, so 7 short scenes make 9 videos.
+- Also in the app: Free mode (your own script, 1 to 5 groups and up to 3 clips per group), importing a video from the gallery for a scene, post text ready to copy, daily streak, and local reminders.
+- Privacy, current version: no account, no server, no analytics, no ads, no tracking. Takes and finished videos stay on the device and leave it only when the user shares them.
+- What it is not: not a free-form timeline editor; no AI-generated video or voice; it does not post to social networks; no commercial or trending music is bundled.
+
+## Pages
+
+- [Home, Portuguese](https://murillomaia.github.io/trendificator-site/): what the app does, an interactive demo of the paced teleprompter and captions, the 14 trends and the FAQ
+- [Home, English](https://murillomaia.github.io/trendificator-site/en/): the same content in English
+- [Suporte](https://murillomaia.github.io/trendificator-site/suporte/): help with common problems and the support contact, in Portuguese
+- [Support](https://murillomaia.github.io/trendificator-site/en/support/): the same in English
+- [Privacy note](https://murillomaia.github.io/trendificator-site/privacidade/): what the app stores on the device, the permissions it asks for and what leaves the phone, in Portuguese and English

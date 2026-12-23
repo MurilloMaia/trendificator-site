@@ -3,19 +3,500 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trendificator</title>
-<link rel="stylesheet" href="style.css">
+<title>Trendificator: teleprompter com roteiro pronto para Reels</title>
+<meta name="description" content="Roteiro pronto, teleprompter no ritmo e legenda palavra por palavra. Grave cena por cena e saia com o vídeo montado, sem editar. Em breve no iPhone.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://murillomaia.github.io/trendificator-site/">
+<link rel="alternate" hreflang="pt-BR" href="https://murillomaia.github.io/trendificator-site/">
+<link rel="alternate" hreflang="en" href="https://murillomaia.github.io/trendificator-site/en/">
+<link rel="alternate" hreflang="x-default" href="https://murillomaia.github.io/trendificator-site/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-PtdI6/36DhPdMEgjNWV5ExIEqFovVcjUHPeOyApfBhs='; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="theme-color" content="#080511">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Trendificator">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://murillomaia.github.io/trendificator-site/">
+<meta property="og:title" content="A trend do dia vira o seu vídeo">
+<meta property="og:description" content="Roteiro pronto, teleprompter no ritmo e legenda palavra por palavra. Grave cena por cena e saia com o vídeo montado, sem editar.">
+<meta property="og:image" content="https://murillomaia.github.io/trendificator-site/assets/img/og-pt.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Trendificator: a trend do dia vira o seu vídeo. Um celular mostra o roteiro aceso palavra por palavra sobre a guia de enquadramento.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="assets/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/sora-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/sora-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.className='js'</script>
+<script src="assets/site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://murillomaia.github.io/trendificator-site/#org",
+      "name": "Trendificator",
+      "url": "https://murillomaia.github.io/trendificator-site/",
+      "logo": "https://murillomaia.github.io/trendificator-site/assets/img/icon-192.png",
+      "slogan": "Trendifica aí"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://murillomaia.github.io/trendificator-site/#site",
+      "name": "Trendificator",
+      "url": "https://murillomaia.github.io/trendificator-site/",
+      "inLanguage": ["pt-BR", "en"],
+      "publisher": { "@id": "https://murillomaia.github.io/trendificator-site/#org" }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://murillomaia.github.io/trendificator-site/#app",
+      "name": "Trendificator",
+      "alternateName": "Trendifica aí",
+      "description": "Aplicativo para iPhone que transforma a trend do dia em um vídeo curto: roteiro pronto, gravação guiada cena por cena com teleprompter no ritmo e guia de enquadramento, legendas dinâmicas e efeitos, tudo processado no aparelho.",
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "Vídeo",
+      "operatingSystem": "iOS 15.0 ou mais recente",
+      "inLanguage": ["pt-BR", "en"],
+      "url": "https://murillomaia.github.io/trendificator-site/",
+      "image": "https://murillomaia.github.io/trendificator-site/assets/img/og-pt.png",
+      "creativeWorkStatus": "Em teste fechado pelo TestFlight; ainda não está na App Store e não há link público para testar",
+      "publisher": { "@id": "https://murillomaia.github.io/trendificator-site/#org" },
+      "featureList": [
+        "Trend do dia com roteiro pronto, entre 14 modelos",
+        "Teleprompter no ritmo, de 110 a 220 palavras por minuto",
+        "Guia de enquadramento e áreas seguras de Instagram, TikTok e YouTube Shorts",
+        "Contagem 3-2-1, modo treino e regravação por cena",
+        "Legendas dinâmicas sincronizadas pelo ritmo do roteiro, sem reconhecimento de voz",
+        "Movimentos de câmera, transições e efeitos sonoros automáticos",
+        "Vários vídeos a partir de uma gravação, combinando ganchos e chamadas",
+        "Exportação em 1080×1920 feita no aparelho"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://murillomaia.github.io/trendificator-site/#page",
+      "url": "https://murillomaia.github.io/trendificator-site/",
+      "name": "Trendificator: teleprompter com roteiro pronto para Reels",
+      "inLanguage": "pt-BR",
+      "isPartOf": { "@id": "https://murillomaia.github.io/trendificator-site/#site" },
+      "about": { "@id": "https://murillomaia.github.io/trendificator-site/#app" },
+      "primaryImageOfPage": "https://murillomaia.github.io/trendificator-site/assets/img/og-pt.png"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://murillomaia.github.io/trendificator-site/#faq",
+      "inLanguage": "pt-BR",
+      "mainEntity": [
+        { "@type": "Question", "name": "O que é o Trendificator?", "acceptedAnswer": { "@type": "Answer", "text": "É um aplicativo para iPhone que transforma a trend do dia em um vídeo curto seu. Ele entrega o roteiro pronto, guia a gravação cena por cena com um teleprompter que dita o ritmo e monta o vídeo com legendas e efeitos. Tudo é processado no próprio celular." } },
+        { "@type": "Question", "name": "Já dá para baixar?", "acceptedAnswer": { "@type": "Answer", "text": "Ainda não. O app está em teste no iPhone com um grupo fechado, pelo TestFlight da Apple, e ainda não está na App Store. Quando houver um link público para testar ou baixar, ele aparece nesta página." } },
+        { "@type": "Question", "name": "Preciso decorar o texto?", "acceptedAnswer": { "@type": "Answer", "text": "Não. O roteiro aparece na tela e cada palavra acende na hora de falar, no ritmo que você escolher, de 110 a 220 palavras por minuto. No modo treino você ensaia a cena com o teleprompter sem gravar nada." } },
+        { "@type": "Question", "name": "Preciso saber editar?", "acceptedAnswer": { "@type": "Answer", "text": "Não. Depois que você grava as cenas, o app junta tudo em um vídeo vertical de 1080×1920 e coloca legenda palavra por palavra, movimentos de câmera, transições e efeitos sonoros. Você pode regravar só a cena que não ficou boa." } },
+        { "@type": "Question", "name": "Como a legenda fica sincronizada sem inteligência artificial?", "acceptedAnswer": { "@type": "Answer", "text": "O app dita o ritmo. Os mesmos tempos que acendem cada palavra do roteiro enquanto você grava são usados para a legenda. Por isso não há reconhecimento de voz, e o vídeo não precisa sair do celular para ser legendado." } },
+        { "@type": "Question", "name": "Qual é a diferença para um app de teleprompter?", "acceptedAnswer": { "@type": "Answer", "text": "Um teleprompter mostra o texto que você já escreveu. O Trendificator cuida do antes e do depois: traz o roteiro pronto dividido em cenas, mostra o enquadramento de cada uma e entrega o vídeo montado, com legenda sincronizada e efeitos." } },
+        { "@type": "Question", "name": "Meus vídeos vão para algum servidor? Preciso criar conta?", "acceptedAnswer": { "@type": "Answer", "text": "Não. Na versão atual o app não tem conta, não tem servidor e não usa ferramentas de analytics. As gravações e os vídeos prontos ficam no seu celular, e só saem dele quando você escolhe compartilhar. Se isso mudar, o aviso de privacidade será atualizado antes." } },
+        { "@type": "Question", "name": "Quanto custa?", "acceptedAnswer": { "@type": "Answer", "text": "Ainda não há preços. Na versão de teste, salvar e compartilhar vídeos é livre, e os vídeos saem com a marca do Trendificator. Os planos serão anunciados no lançamento." } },
+        { "@type": "Question", "name": "Funciona no Android?", "acceptedAnswer": { "@type": "Answer", "text": "Por enquanto, só no iPhone, com iOS 15 ou mais recente." } },
+        { "@type": "Question", "name": "O vídeo serve para Reels, TikTok e YouTube Shorts?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. O vídeo sai na vertical, em 1080×1920, e durante a gravação o app mostra as áreas seguras da rede que você escolheu, para o texto não ficar atrás dos botões. O texto do post também vem pronto para copiar." } },
+        { "@type": "Question", "name": "Posso usar música em alta?", "acceptedAnswer": { "@type": "Answer", "text": "O app não traz músicas comerciais. Ele oferece quatro trilhas livres, de domínio público, ou a opção “Sem música”. O áudio em alta você adiciona no Instagram ou no TikTok na hora de postar." } },
+        { "@type": "Question", "name": "Posso gravar com o meu próprio texto?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. No Modo livre você monta o seu modelo, com 1 a 5 grupos e até 3 clipes por grupo, e escreve o roteiro de cada clipe. Também dá para usar um vídeo que já está na galeria no lugar de uma cena." } },
+        { "@type": "Question", "name": "Tenho vergonha de gravar. O app ajuda?", "acceptedAnswer": { "@type": "Answer", "text": "Ele foi pensado para isso. Cada cena é uma frase curta, você pode treinar antes sem gravar, o ritmo do texto evita a pressa e dá para regravar só a cena que não ficou boa, sem refazer o vídeo inteiro." } }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
-<header><span class="brand">Trendificator</span></header>
-<main>
-<h1>Trendifica aí</h1>
-<p>A trend do dia vira o seu vídeo: roteiro, gravação guiada, legendas e efeitos, tudo no seu iPhone.</p>
-<p lang="en">Today's trend becomes your own short video, guided scene by scene and processed on your iPhone.</p>
-<ul class="links">
-<li><a href="privacidade/">Aviso de privacidade · Privacy note</a></li>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="progress" aria-hidden="true"></div>
+
+<header class="top">
+<div class="wrap">
+<a class="brand" href="./"><img src="assets/img/symbol-72.webp" width="36" height="36" alt=""><span>Trendificator</span></a>
+<nav class="nav" aria-label="Seções">
+<a href="#como-funciona">Como funciona</a>
+<a href="#demo">Teste o ritmo</a>
+<a href="#trends">Trends</a>
+<a href="#perguntas">Perguntas</a>
+</nav>
+<a class="lang" href="en/" hreflang="en" lang="en">EN<span class="vh">: English version</span></a>
+</div>
+</header>
+
+<main id="conteudo">
+
+<section class="hero">
+<div class="wrap">
+<div class="hero-copy">
+<p class="chip"><span class="dot"></span>Em breve no iPhone</p>
+
+
+<h1>A trend do dia vira <span class="grad-text">o seu vídeo.</span></h1>
+<p class="lead">Não sabe o que falar e trava na frente da câmera? O Trendificator traz o <strong>roteiro pronto</strong>, <strong>dita o ritmo</strong> enquanto você grava e <strong>monta o vídeo</strong> com legenda e efeitos. Tudo no seu celular, sem editar.</p>
+<div class="cta-row">
+<a class="btn" href="#demo">Testar o ritmo agora</a>
+<a class="btn btn-ghost" href="#como-funciona">Ver como funciona</a>
+
+
+</div>
+<p class="cta-note">O app ainda não está na App Store. A demonstração roda aqui na página, sem usar a sua câmera.</p>
+
+</div>
+<div class="hero-stage" aria-hidden="true">
+<div class="phone" data-hero-phone>
+<div class="screen">
+<div class="scr scr-cam is-on">
+<div class="cam-tag"><b data-pattern="Gancho # de 3">Gancho 1 de 3</b><span>Plano fechado · guia</span></div>
+<p class="prompter"><span><span class="w on">Uma</span> dica rápida que vai te poupar dor de cabeça.</span></p>
+<svg class="guide" viewBox="0 0 300 330" preserveAspectRatio="none"><ellipse cx="150" cy="104" rx="84" ry="104"/><path d="M12 330c0-66 62-100 138-100s138 34 138 100"/></svg>
+<div class="cam-bar"><span class="rec"><i></i></span><span class="rec-label">REC</span></div>
+</div>
+</div>
+</div>
+<span hidden data-hook="Uma dica rápida que vai te poupar dor de cabeça."></span>
+<span hidden data-hook="Pare tudo: essa dica é rapidinha."></span>
+<span hidden data-hook="Ninguém te conta isso, mas deveria."></span>
+</div>
+<ul class="facts">
+<li><span><b>14 trends</b> com roteiro pronto, uma em destaque por dia</span></li>
+<li><span><b>Legenda sincronizada</b> sem IA nem reconhecimento de voz</span></li>
+<li><span><b>Seus vídeos ficam no celular:</b> sem conta, sem servidor</span></li>
 </ul>
+</div>
+</section>
+
+<section aria-labelledby="t-dores">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">O que trava o vídeo</p>
+<h2 id="t-dores">Você sabe que precisa postar. O difícil é o resto.</h2>
+</div>
+<ul class="pains">
+<li class="pain reveal"><q>Não sei o que falar.</q><span class="arrow"></span><p><b>A trend do dia já vem com o roteiro,</b> dividido em cenas curtas: gancho, conteúdo e chamada. Você só precisa ler.</p></li>
+<li class="pain reveal"><q>Eu travo na frente da câmera.</q><span class="arrow"></span><p><b>O app dita o ritmo.</b> Cada palavra acende na hora de falar, a guia mostra onde ficar e dá para treinar antes, sem gravar.</p></li>
+<li class="pain reveal"><q>Não sei editar.</q><span class="arrow"></span><p><b>A montagem é automática.</b> Legenda palavra por palavra, movimentos de câmera, transições e sons entram sozinhos.</p></li>
+</ul>
+</div>
+</section>
+
+<section id="como-funciona" aria-labelledby="t-como">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">Como funciona</p>
+<h2 id="t-como">Da ideia ao vídeo pronto, em quatro passos.</h2>
+<p>Role a página: o celular mostra o que acontece em cada etapa.</p>
+</div>
+<div class="story-grid" data-story data-line="Uma dica rápida que vai te poupar dor de cabeça.">
+<div class="story-phone" aria-hidden="true">
+<div class="phone">
+<div class="screen">
+
+<div class="scr scr-home is-on">
+<div class="app-h"><span>Início</span><span class="help">?</span></div>
+<div class="card">
+<div class="trend-top"><small>TREND DE HOJE</small><b>Uma dica rápida</b></div>
+<div class="trend-body"><span>Dica curta e útil é o formato mais salvo e compartilhado.</span><em>9 variações para gravar</em></div>
+</div>
+<div class="app-btn">Gravar</div>
+<div class="card mini"><small>Roteiro pronto</small><b>Gancho · A dica · Chamada</b><div class="bar"><i></i></div></div>
+<div class="card streak"><img src="assets/img/symbol-72.webp" width="40" height="40" alt="" loading="lazy"><div><b>7 dias seguidos</b><span>Exemplo de sequência</span></div></div>
+</div>
+
+<div class="scr scr-cam">
+<div class="cam-tag"><b>Gancho 1 de 3</b><span>Plano fechado · guia</span></div>
+<p class="prompter"><span><span class="w">Uma</span> <span class="w on">dica</span> rápida que vai te poupar dor de cabeça.</span></p>
+<svg class="guide" viewBox="0 0 300 330" preserveAspectRatio="none"><ellipse cx="150" cy="104" rx="84" ry="104"/><path d="M12 330c0-66 62-100 138-100s138 34 138 100"/></svg>
+<div class="cam-bar"><span class="rec"><i></i></span><span class="rec-label">REC</span></div>
+</div>
+
+<div class="scr scr-video">
+<div class="video">
+<div class="person"><i class="head"></i><i class="body"></i></div>
+<div class="fx"><span>Zoom lento</span><span>Transição</span><span>Som</span></div>
+<div class="mark"><img src="assets/img/symbol-72.webp" width="24" height="24" alt="" loading="lazy">Trendifica aí</div>
+<p class="caption"><span><span class="w">UMA</span> <span class="w on">DICA</span> <span class="w">RÁPIDA</span></span></p>
+<p class="vlabel">Gancho 1 · A dica · Chamada 1</p>
+<div class="vbar bar"><i></i></div>
+</div>
+</div>
+
+<div class="scr scr-done">
+<div class="done-top"><span class="ok">✓</span><b>Salvo na galeria</b><span>1080 × 1920 · feito no seu celular</span></div>
+<div class="card post"><small>Texto do post</small><span>Dica rápida: antes de fechar qualquer serviço, pergunte o que está incluído no preço 💡 Salva para lembrar.</span><span class="copy">Copiar texto</span></div>
+<div class="thumbs"><i></i><i></i><i></i></div>
+</div>
+
+</div>
+</div>
+</div>
+
+<ol class="steps">
+<li class="step" id="passo-1">
+<h3>A trend do dia, com roteiro</h3>
+<p>Você abre o app e a ideia já está lá: uma trend em formato de fala, com o texto de cada cena e o motivo de ela funcionar. A trend muda todo dia, à meia-noite.</p>
+<ul><li>14 trends no app</li><li>Roteiro por cena</li><li>Busca por nome</li></ul>
+</li>
+<li class="step" id="passo-2">
+<h3>Gravação guiada, cena por cena</h3>
+<p>Contagem 3-2-1 e o roteiro aparece no ritmo: cada palavra acende na hora de falar. A guia tracejada mostra o enquadramento, e a gravação para sozinha na última palavra.</p>
+<ul><li>Velocidade ajustável</li><li>Modo treino</li><li>Regravar só uma cena</li><li>Câmera frontal ou traseira</li></ul>
+</li>
+<li class="step" id="passo-3">
+<h3>Montagem automática</h3>
+<p>O app junta as cenas e coloca a legenda palavra por palavra, com os mesmos tempos do roteiro. Zoom lento, destaque na palavra-chave, transições e efeitos sonoros entram sozinhos.</p>
+<ul><li>Legenda dinâmica</li><li>Movimentos de câmera</li><li>Trilha livre opcional</li><li>Tudo no aparelho</li></ul>
+</li>
+<li class="step" id="passo-4">
+<h3>Pronto para postar</h3>
+<p>Veja a prévia, salve na galeria em 1080×1920 ou compartilhe direto. O texto do post vem pronto para copiar, e as outras combinações de gancho e chamada viram mais vídeos para os próximos dias.</p>
+<ul><li>Reels, TikTok e Shorts</li><li>Texto do post</li><li>Vários vídeos por gravação</li></ul>
+</li>
+</ol>
+</div>
+</div>
+</section>
+
+<section id="demo" class="demo" aria-labelledby="t-demo">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">Demonstração</p>
+<h2 id="t-demo">Teste o ritmo. Leia uma frase como se estivesse gravando.</h2>
+<p>Escolha um gancho ou escreva o seu, ajuste a velocidade e toque em gravar. Esta página não usa a sua câmera nem o seu microfone: nada é gravado.</p>
+</div>
+<div class="demo-grid" data-demo
+ data-decimal=","
+ data-speed="# palavras/min · @ s"
+ data-idle="Toque em <b>Gravar demonstração</b> e leia em voz alta quando a palavra acender."
+ data-ready="Prepare-se…"
+ data-practice="Treino: nada seria gravado."
+ data-practicing="Treinando. No app, o treino usa o mesmo ritmo e não grava."
+ data-practiced="Treino feito. Quando estiver confortável, grave."
+ data-reading="<b>Gravando.</b> Leia cada palavra quando ela acender."
+ data-building="Montando o vídeo…"
+ data-captions="<b>A legenda usa os mesmos tempos</b> que acenderam o roteiro."
+ data-done="Pronto. Foi assim que a legenda já nasceu sincronizada.">
+<div class="demo-phone">
+<div class="phone" aria-hidden="true">
+<div class="screen">
+<div class="scr scr-cam is-on">
+<div class="cam-tag"><b>Gancho 1 de 3</b><span>Plano fechado · guia</span></div>
+<p class="prompter"><span>Uma dica rápida que vai te poupar dor de cabeça.</span></p>
+<svg class="guide" viewBox="0 0 300 330" preserveAspectRatio="none"><ellipse cx="150" cy="104" rx="84" ry="104"/><path d="M12 330c0-66 62-100 138-100s138 34 138 100"/></svg>
+<div class="cam-bar"><span class="rec"><i></i></span><span class="rec-label">REC</span></div>
+<div class="count"></div>
+</div>
+<div class="scr scr-video">
+<div class="video">
+<div class="person"><i class="head"></i><i class="body"></i></div>
+<div class="mark"><img src="assets/img/symbol-72.webp" width="24" height="24" alt="" loading="lazy">Trendifica aí</div>
+<p class="caption"></p>
+<div class="vbar bar"><i></i></div>
+</div>
+</div>
+</div>
+</div>
+<p class="demo-status needs-js" data-status role="status" aria-live="polite"></p>
+<noscript><p class="demo-status">A demonstração interativa precisa de JavaScript. O restante da página funciona sem ele.</p></noscript>
+</div>
+
+<div class="panel needs-js">
+<fieldset class="field">
+<legend>1. Escolha um gancho das trends do app</legend>
+<div class="picks">
+<button class="pick" type="button" aria-pressed="true" data-script="Uma dica rápida que vai te poupar dor de cabeça.">Uma dica rápida</button>
+<button class="pick" type="button" aria-pressed="false" data-script="Três erros que eu cometi no começo e que você pode evitar.">3 erros do começo</button>
+<button class="pick" type="button" aria-pressed="false" data-script="Essa é a pergunta que eu mais ouço dos meus clientes.">A pergunta que todo cliente faz</button>
+<button class="pick" type="button" aria-pressed="false" data-script="Mito ou verdade? Vamos ver se você acerta.">Mito ou verdade?</button>
+<button class="pick" type="button" aria-pressed="false" data-script="Deixa eu te contar por que eu comecei.">Por que eu comecei</button>
+</div>
+</fieldset>
+<div class="field">
+<label for="demo-text">…ou escreva a sua frase</label>
+<textarea id="demo-text" maxlength="160" rows="2" spellcheck="true" aria-describedby="demo-text-note">Uma dica rápida que vai te poupar dor de cabeça.</textarea>
+<small id="demo-text-note">O texto fica só nesta página. Vírgulas e pontos viram pausas, como no app.</small>
+</div>
+<div class="field">
+<label for="demo-speed">2. Ajuste a velocidade</label>
+<div class="speed">
+<input id="demo-speed" type="range" min="110" max="220" step="5" value="145">
+<output for="demo-speed demo-text">145 palavras/min</output>
+</div>
+<small>De 110 a 220 palavras por minuto, o mesmo intervalo do app.</small>
+</div>
+</div>
+<div class="demo-go needs-js">
+<div class="demo-actions">
+<button class="btn" type="button" data-start data-idle="Gravar demonstração" data-stop="Parar" data-again="Gravar de novo">Gravar demonstração</button>
+<button class="btn btn-ghost" type="button" data-practice>Treinar antes</button>
+</div>
+<p class="aha" data-aha hidden><b>É por isso que não precisa de IA.</b> O app sabe quando cada palavra é dita porque foi ele quem marcou o ritmo. A legenda sai certa sem ouvir a sua voz e sem mandar o vídeo para lugar nenhum.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="varios-videos" aria-labelledby="t-mix">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">Multiplicador</p>
+<h2 id="t-mix">Grave uma vez. Saia com vários vídeos.</h2>
+<p>Cada trend tem mais de uma versão de gancho e de chamada. Você grava 7 cenas curtas de “Uma dica rápida” e o app combina tudo em 9 vídeos diferentes, para postar ao longo dos dias.</p>
+</div>
+<div class="mix reveal" data-mix data-title="Vídeo # de 9 · Gancho @ + A dica + Chamada $" data-body="Antes de fechar qualquer serviço, pergunte o que está incluído no preço. Combinado não sai caro.">
+<div class="mix-cols">
+<div class="mix-col">
+<h3>Gancho · 3 versões</h3>
+<button class="pick" type="button" aria-pressed="true" data-hook-pick="Uma dica rápida que vai te poupar dor de cabeça.">Uma dica rápida que vai te poupar dor de cabeça.</button>
+<button class="pick" type="button" aria-pressed="false" data-hook-pick="Pare tudo: essa dica é rapidinha.">Pare tudo: essa dica é rapidinha.</button>
+<button class="pick" type="button" aria-pressed="false" data-hook-pick="Ninguém te conta isso, mas deveria.">Ninguém te conta isso, mas deveria.</button>
+</div>
+<div class="mix-col">
+<h3>A dica · 1 versão</h3>
+<p>Antes de fechar qualquer serviço, pergunte o que está incluído no preço. Combinado não sai caro.</p>
+</div>
+<div class="mix-col">
+<h3>Chamada · 3 versões</h3>
+<button class="pick" type="button" aria-pressed="true" data-call-pick="Salva para lembrar na próxima vez.">Salva para lembrar na próxima vez.</button>
+<button class="pick" type="button" aria-pressed="false" data-call-pick="Manda para quem precisa ouvir isso.">Manda para quem precisa ouvir isso.</button>
+<button class="pick" type="button" aria-pressed="false" data-call-pick="Quer mais dicas assim? Me segue.">Quer mais dicas assim? Me segue.</button>
+</div>
+</div>
+<div class="mix-out">
+<p class="formula">3 × 1 × 3 = <span class="grad-text">9 vídeos</span></p>
+<div class="grid9" aria-hidden="true"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></div>
+<div class="needs-js" aria-live="polite">
+<p class="eyebrow" data-mix-title>Vídeo 1 de 9 · Gancho 1 + A dica + Chamada 1</p>
+<p class="mix-script" data-mix-script></p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="trends" aria-labelledby="t-trends">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">O que falar</p>
+<h2 id="t-trends">14 trends com roteiro, prontas para o seu negócio.</h2>
+<p>São formatos de fala, sem dança e sem dublagem. Veja o gancho de cada uma e teste no ritmo.</p>
+</div>
+<ul class="trends">
+<li class="trend"><h3>3 lições que o meu negócio me ensinou</h3><p>“Meu negócio me ensinou três coisas que eu queria ter sabido antes.”</p><button class="needs-js" type="button" data-try="Meu negócio me ensinou três coisas que eu queria ter sabido antes." aria-label="Testar o gancho de 3 lições que o meu negócio me ensinou">Testar</button></li>
+<li class="trend"><h3>Uma dica rápida</h3><p>“Uma dica rápida que vai te poupar dor de cabeça.”</p><button class="needs-js" type="button" data-try="Uma dica rápida que vai te poupar dor de cabeça." aria-label="Testar o gancho de Uma dica rápida">Testar</button></li>
+<li class="trend"><h3>3 erros que eu cometi no começo</h3><p>“Três erros que eu cometi no começo e que você pode evitar.”</p><button class="needs-js" type="button" data-try="Três erros que eu cometi no começo e que você pode evitar." aria-label="Testar o gancho de 3 erros que eu cometi no começo">Testar</button></li>
+<li class="trend"><h3>Bastidores do meu dia</h3><p>“Vem ver como é um dia de trabalho por aqui.”</p><button class="needs-js" type="button" data-try="Vem ver como é um dia de trabalho por aqui." aria-label="Testar o gancho de Bastidores do meu dia">Testar</button></li>
+<li class="trend"><h3>A pergunta que todo cliente me faz</h3><p>“Essa é a pergunta que eu mais ouço dos meus clientes.”</p><button class="needs-js" type="button" data-try="Essa é a pergunta que eu mais ouço dos meus clientes." aria-label="Testar o gancho de A pergunta que todo cliente me faz">Testar</button></li>
+<li class="trend"><h3>Meu negócio em uma palavra</h3><p>“Se eu tivesse que resumir o meu trabalho em uma palavra, qual seria?”</p><button class="needs-js" type="button" data-try="Se eu tivesse que resumir o meu trabalho em uma palavra, qual seria?" aria-label="Testar o gancho de Meu negócio em uma palavra">Testar</button></li>
+<li class="trend"><h3>Mito ou verdade?</h3><p>“Mito ou verdade? Vamos ver se você acerta.”</p><button class="needs-js" type="button" data-try="Mito ou verdade? Vamos ver se você acerta." aria-label="Testar o gancho de Mito ou verdade?">Testar</button></li>
+<li class="trend"><h3>3 motivos para me escolher</h3><p>“Três motivos para escolher [o nome do seu negócio].”</p><button class="needs-js" type="button" data-try="Três motivos para escolher o meu negócio." aria-label="Testar o gancho de 3 motivos para me escolher">Testar</button></li>
+<li class="trend"><h3>O que ninguém te conta sobre trabalhar por conta própria</h3><p>“O que ninguém te conta sobre trabalhar por conta própria.”</p><button class="needs-js" type="button" data-try="O que ninguém te conta sobre trabalhar por conta própria." aria-label="Testar o gancho de O que ninguém te conta sobre trabalhar por conta própria">Testar</button></li>
+<li class="trend"><h3>Antes e depois</h3><p>“Olha a diferença que um trabalho bem feito faz.”</p><button class="needs-js" type="button" data-try="Olha a diferença que um trabalho bem feito faz." aria-label="Testar o gancho de Antes e depois">Testar</button></li>
+<li class="trend"><h3>Se eu começasse hoje</h3><p>“Se eu começasse hoje, faria duas coisas diferentes.”</p><button class="needs-js" type="button" data-try="Se eu começasse hoje, faria duas coisas diferentes." aria-label="Testar o gancho de Se eu começasse hoje">Testar</button></li>
+<li class="trend"><h3>Isso ou aquilo?</h3><p>“Isso ou aquilo? Responde rápido nos comentários.”</p><button class="needs-js" type="button" data-try="Isso ou aquilo? Responde rápido nos comentários." aria-label="Testar o gancho de Isso ou aquilo?">Testar</button></li>
+<li class="trend"><h3>Por que eu comecei</h3><p>“Deixa eu te contar por que eu comecei.”</p><button class="needs-js" type="button" data-try="Deixa eu te contar por que eu comecei." aria-label="Testar o gancho de Por que eu comecei">Testar</button></li>
+<li class="trend"><h3>Gratidão aos clientes</h3><p>“Esse vídeo é para quem confia no meu trabalho.”</p><button class="needs-js" type="button" data-try="Esse vídeo é para quem confia no meu trabalho." aria-label="Testar o gancho de Gratidão aos clientes">Testar</button></li>
+</ul>
+</div>
+</section>
+
+<section id="para-quem" aria-labelledby="t-quem">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">Para quem é</p>
+<h2 id="t-quem">Feito para quem vende, atende e não tem tempo de virar editor.</h2>
+</div>
+<ul class="who reveal">
+<li>Nutricionistas</li><li>Corretores de imóveis</li><li>Personal trainers</li><li>Salões e estética</li><li>Confeitarias e restaurantes</li><li>Lojas de bairro</li><li>Prestadores de serviço</li><li>Profissionais autônomos</li>
+</ul>
+</div>
+</section>
+
+<section id="privacidade" aria-labelledby="t-priv">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">Privacidade</p>
+<h2 id="t-priv">O que você grava fica no seu celular.</h2>
+<p>Gravação, legenda, efeitos e exportação acontecem no aparelho. É assim que o app funciona hoje, e o <a href="privacidade/">aviso de privacidade</a> diz o mesmo.</p>
+</div>
+<div class="split">
+<div class="boxed reveal">
+<h3>Na versão atual</h3>
+<ul class="ticks">
+<li><span><b>Sem conta.</b> Você abre e grava, sem cadastro.</span></li>
+<li><span><b>Sem servidor.</b> Seus vídeos não são enviados para lugar nenhum.</span></li>
+<li><span><b>Sem analytics, anúncios ou rastreamento.</b></span></li>
+<li><span><b>Permissões só na hora:</b> câmera e microfone ao gravar, galeria só para salvar.</span></li>
+</ul>
+</div>
+<div class="boxed reveal">
+<h3>O que o Trendificator não é</h3>
+<ul class="ticks no">
+<li><span><b>Não é um editor com linha do tempo.</b> É gravação guiada por modelos.</span></li>
+<li><span><b>Não gera vídeo nem voz com IA.</b> Quem aparece e fala é você.</span></li>
+<li><span><b>Não posta por você.</b> Você salva e publica onde quiser.</span></li>
+<li><span><b>Não traz música comercial.</b> O áudio em alta você põe na rede, ao postar.</span></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section id="perguntas" aria-labelledby="t-faq">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">Perguntas</p>
+<h2 id="t-faq">Perguntas frequentes</h2>
+</div>
+<div class="faq">
+<details open><summary><h3>O que é o Trendificator?</h3></summary><div><p>É um aplicativo para iPhone que transforma a trend do dia em um vídeo curto seu. Ele entrega o roteiro pronto, guia a gravação cena por cena com um teleprompter que dita o ritmo e monta o vídeo com legendas e efeitos. Tudo é processado no próprio celular.</p></div></details>
+<details><summary><h3>Já dá para baixar?</h3></summary><div><p>Ainda não. O app está em teste no iPhone com um grupo fechado, pelo TestFlight da Apple, e ainda não está na App Store. Quando houver um link público para testar ou baixar, ele aparece nesta página.</p></div></details>
+<details><summary><h3>Preciso decorar o texto?</h3></summary><div><p>Não. O roteiro aparece na tela e cada palavra acende na hora de falar, no ritmo que você escolher, de 110 a 220 palavras por minuto. No modo treino você ensaia a cena com o teleprompter sem gravar nada.</p></div></details>
+<details><summary><h3>Preciso saber editar?</h3></summary><div><p>Não. Depois que você grava as cenas, o app junta tudo em um vídeo vertical de 1080×1920 e coloca legenda palavra por palavra, movimentos de câmera, transições e efeitos sonoros. Você pode regravar só a cena que não ficou boa.</p></div></details>
+<details><summary><h3>Como a legenda fica sincronizada sem inteligência artificial?</h3></summary><div><p>O app dita o ritmo. Os mesmos tempos que acendem cada palavra do roteiro enquanto você grava são usados para a legenda. Por isso não há reconhecimento de voz, e o vídeo não precisa sair do celular para ser legendado.</p></div></details>
+<details><summary><h3>Qual é a diferença para um app de teleprompter?</h3></summary><div><p>Um teleprompter mostra o texto que você já escreveu. O Trendificator cuida do antes e do depois: traz o roteiro pronto dividido em cenas, mostra o enquadramento de cada uma e entrega o vídeo montado, com legenda sincronizada e efeitos.</p></div></details>
+<details><summary><h3>Meus vídeos vão para algum servidor? Preciso criar conta?</h3></summary><div><p>Não. Na versão atual o app não tem conta, não tem servidor e não usa ferramentas de analytics. As gravações e os vídeos prontos ficam no seu celular, e só saem dele quando você escolhe compartilhar. Se isso mudar, o aviso de privacidade será atualizado antes.</p><p><a href="privacidade/">Ler o aviso de privacidade</a></p></div></details>
+<details><summary><h3>Quanto custa?</h3></summary><div><p>Ainda não há preços. Na versão de teste, salvar e compartilhar vídeos é livre, e os vídeos saem com a marca do Trendificator. Os planos serão anunciados no lançamento.</p></div></details>
+<details><summary><h3>Funciona no Android?</h3></summary><div><p>Por enquanto, só no iPhone, com iOS 15 ou mais recente.</p></div></details>
+<details><summary><h3>O vídeo serve para Reels, TikTok e YouTube Shorts?</h3></summary><div><p>Sim. O vídeo sai na vertical, em 1080×1920, e durante a gravação o app mostra as áreas seguras da rede que você escolheu, para o texto não ficar atrás dos botões. O texto do post também vem pronto para copiar.</p></div></details>
+<details><summary><h3>Posso usar música em alta?</h3></summary><div><p>O app não traz músicas comerciais. Ele oferece quatro trilhas livres, de domínio público, ou a opção “Sem música”. O áudio em alta você adiciona no Instagram ou no TikTok na hora de postar.</p></div></details>
+<details><summary><h3>Posso gravar com o meu próprio texto?</h3></summary><div><p>Sim. No Modo livre você monta o seu modelo, com 1 a 5 grupos e até 3 clipes por grupo, e escreve o roteiro de cada clipe. Também dá para usar um vídeo que já está na galeria no lugar de uma cena.</p></div></details>
+<details><summary><h3>Tenho vergonha de gravar. O app ajuda?</h3></summary><div><p>Ele foi pensado para isso. Cada cena é uma frase curta, você pode treinar antes sem gravar, o ritmo do texto evita a pressa e dá para regravar só a cena que não ficou boa, sem refazer o vídeo inteiro.</p></div></details>
+</div>
+</div>
+</section>
+
+<section class="final" aria-labelledby="t-final">
+<div class="wrap">
+<div class="boxed reveal">
+<img src="assets/img/symbol-160.webp" width="84" height="84" alt="" loading="lazy">
+<h2 id="t-final">Em breve no iPhone. <span class="grad-text">Trendifica aí.</span></h2>
+<p>O Trendificator já está em teste com um grupo fechado e ainda não está na App Store. Enquanto o link público não chega, teste o ritmo aqui e mande esta página para quem vive adiando o primeiro vídeo.</p>
+<div class="cta-row">
+<a class="btn" href="#demo">Testar o ritmo</a>
+<button class="btn btn-ghost" type="button" hidden data-share="A trend do dia vira o seu vídeo: roteiro pronto, teleprompter no ritmo e legenda automática." data-copied="Link copiado">Compartilhar a página</button>
+</div>
+
+
+</div>
+</div>
+</section>
+
 </main>
-<footer>Trendificator · Trendifica aí</footer>
+
+<footer>
+<div class="wrap">
+<nav aria-label="Rodapé">
+<a href="suporte/">Suporte</a>
+<a href="privacidade/">Privacidade</a>
+<a href="en/" hreflang="en" lang="en">English</a>
+</nav>
+<p>Trendificator · Trendifica aí · © 2026 Zairon Tecnologia LTDA</p>
+</div>
+</footer>
 </body>
 </html>

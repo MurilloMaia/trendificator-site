@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://murillomaia.github.io/trendificator-site/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://murillomaia.github.io/trendificator-site/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://murillomaia.github.io/trendificator-site/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://murillomaia.github.io/trendificator-site/"/>
+  </url>
+  <url>
+    <loc>https://murillomaia.github.io/trendificator-site/en/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://murillomaia.github.io/trendificator-site/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://murillomaia.github.io/trendificator-site/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://murillomaia.github.io/trendificator-site/"/>
+  </url>
+  <url>
+    <loc>https://murillomaia.github.io/trendificator-site/suporte/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://murillomaia.github.io/trendificator-site/suporte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://murillomaia.github.io/trendificator-site/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://murillomaia.github.io/trendificator-site/suporte/"/>
+  </url>
+  <url>
+    <loc>https://murillomaia.github.io/trendificator-site/en/support/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://murillomaia.github.io/trendificator-site/suporte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://murillomaia.github.io/trendificator-site/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://murillomaia.github.io/trendificator-site/suporte/"/>
+  </url>
+  <url>
+    <loc>https://murillomaia.github.io/trendificator-site/privacidade/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+</urlset>
