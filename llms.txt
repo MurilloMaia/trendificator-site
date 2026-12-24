@@ -2,7 +2,7 @@
 
 > Trendificator ("Trendifica aí") is an iPhone app, made in Brazil, that turns the trend of the day into the user's own short vertical video. It gives a ready-made script split into scenes, guides the recording with a teleprompter that sets the pace and a framing guide, then assembles the video with word-by-word captions, camera moves, transitions and sound effects. Everything is processed on the phone.
 
-Status: In closed testing through TestFlight; not on the App Store yet, and there is no public link to join. There is no public price yet. Platform: iPhone, iOS 15 or later. Interface languages: Brazilian Portuguese and English; the ready-made scripts are in Brazilian Portuguese.
+Status: In testing through TestFlight, by invitation only; not on the App Store yet. There is no public price yet. Platform: iPhone, iOS 15 or later. Interface languages: Brazilian Portuguese and English; the ready-made scripts are in Brazilian Portuguese.
 
 ## Facts
 
